@@ -1,0 +1,127 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# VS Code
+.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+/build/
+build/
+/coverage/
+pubspec.lock
+
+# Generated files
+*.g.dart
+*.freezed.dart
+*.mocks.dart
+*.config.dart
+lib/generated/
+.dart_tool/build/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Android
+/android/.gradle/
+/android/app/build/
+/android/build/
+/android/local.properties
+*.jks
+*.keystore
+key.properties
+
+# iOS/macOS
+/ios/Pods/
+/ios/.symlinks/
+/ios/Flutter/Flutter.framework
+/ios/Flutter/Flutter.podspec
+/ios/Runner/GeneratedPluginRegistrant.*
+/macos/Pods/
+/macos/.symlinks/
+/macos/Flutter/Flutter.framework
+/macos/Flutter/Flutter.podspec
+*.xcworkspace
+!default.xcworkspace
+
+# Windows
+/windows/flutter/generated_plugin_registrant.cc
+/windows/flutter/generated_plugin_registrant.h
+/windows/flutter/generated_plugins.cmake
+
+# Linux
+/linux/flutter/generated_plugin_registrant.cc
+/linux/flutter/generated_plugin_registrant.h
+/linux/flutter/generated_plugins.cmake
+
+# Environment & Secrets
+.env
+.env.*
+*.env
+!.env.example
+secrets/
+*.pem
+*.p12
+*.key
+
+# Firebase
+google-services.json
+GoogleService-Info.plist
+firebase_options.dart
+
+# FVM (Flutter Version Management)
+.fvm/
+.fvmrc
+
+# Test
+coverage/
+test/.test_coverage.dart
+.test_coverage.dart
+
+# Crash reports
+crashlytics-build.properties
+
+# Temp files
+*.tmp
+*.temp
+.cache/
+*.bak
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
